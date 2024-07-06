@@ -1,11 +1,12 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Card from '../components/Card.astro';
+import Layout from "../layouts/Layout.astro";
+import Topbar from "../components/Topbar.jsx"
+import Card from "../components/Card.astro";
 ---
 
 <Layout title="Welcome to Astro.">
-	<main>
-		<svg
+  <main>
+    <!-- <svg
 			class="astro-a"
 			width="495"
 			height="623"
@@ -59,65 +60,120 @@ import Card from '../components/Card.astro';
 				title="Community"
 				body="Come say hi to our amazing Discord community. ❤️"
 			/>
-		</ul>
-	</main>
+		</ul> -->
+
+    <Topbar client:load/>
+
+    <div class="clip-diente"></div>
+    <div style="height: 4200px; background: linear-gradient(to bottom, #3d5bc7, white)">
+
+    </div>
+  </main>
 </Layout>
 
 <style>
-	main {
-		margin: auto;
-		padding: 1rem;
-		width: 800px;
-		max-width: calc(100% - 2rem);
-		color: white;
-		font-size: 20px;
-		line-height: 1.6;
-	}
-	.astro-a {
-		position: absolute;
-		top: -32px;
-		left: 50%;
-		transform: translatex(-50%);
-		width: 220px;
-		height: auto;
-		z-index: -1;
-	}
-	h1 {
-		font-size: 4rem;
-		font-weight: 700;
-		line-height: 1;
-		text-align: center;
-		margin-bottom: 1em;
-	}
-	.text-gradient {
-		background-image: var(--accent-gradient);
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-size: 400%;
-		background-position: 0%;
-	}
-	.instructions {
-		margin-bottom: 2rem;
-		border: 1px solid rgba(var(--accent-light), 25%);
-		background: linear-gradient(rgba(var(--accent-dark), 66%), rgba(var(--accent-dark), 33%));
-		padding: 1.5rem;
-		border-radius: 8px;
-	}
-	.instructions code {
-		font-size: 0.8em;
-		font-weight: bold;
-		background: rgba(var(--accent-light), 12%);
-		color: rgb(var(--accent-light));
-		border-radius: 4px;
-		padding: 0.3em 0.4em;
-	}
-	.instructions strong {
-		color: rgb(var(--accent-light));
-	}
-	.link-card-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(24ch, 1fr));
-		gap: 2rem;
-		padding: 0;
-	}
+  .clip-diente {
+  width: 200px;
+  height: 200px;
+  background-color: #3498db;
+  clip-path: polygon(
+    3% 12%,   /* Punto 1 */
+    9% 3%,    /* Punto 2 */
+    33% 3%,   /* Punto 3 */
+    40% 8%,   /* Punto 4 */
+    53% 5%,   /* Punto 5 */
+    82% 5%,   /* Punto 6 */
+    93% 15%,  /* Punto 7 */
+    83% 33%,  /* Punto 8 */
+    86% 43%,  /* Punto 9 */
+    88% 49%,  /* Punto 10 */
+    91% 57%,  /* Punto 11 */
+    91% 64%,  /* Punto 12 */
+    90% 71%,  /* Punto 13 */
+    88% 77%,  /* Punto 14 */
+    85% 85%,  /* Punto 15 */
+    82% 89%,  /* Punto 16 */
+    77% 91%,  /* Punto 17 */
+    69% 85%,  /* Punto 18 */
+    66% 76%,  /* Punto 19 */
+    64% 66%,  /* Punto 20 */
+    58% 61%,  /* Punto 21 */
+    50% 62%,  /* Punto 22 */
+    44% 64%,  /* Punto 23 */
+    41% 70%,  /* Punto 24 */
+    36% 78%,  /* Punto 25 */
+    32% 85%,  /* Punto 26 */
+    28% 90%,  /* Punto 27 */
+    21% 91%,  /* Punto 28 */
+    14% 88%,  /* Punto 29 */
+    9% 85%,   /* Punto 30 */
+    9% 77%,   /* Punto 31 */
+    12% 70%,  /* Punto 32 */
+    14% 61%,  /* Punto 33 */
+    14% 55%,  /* Punto 34 */
+    15% 47%,  /* Punto 35 */
+    10% 40%,  /* Punto 36 */
+    5% 36%    /* Punto 37 */
+  );
+}
+
+  /* main {
+    margin: auto;
+    padding: 1rem;
+    width: 800px;
+    max-width: calc(100% - 2rem);
+    color: white;
+    font-size: 20px;
+    line-height: 1.6;
+  } */
+  .astro-a {
+    position: absolute;
+    top: -32px;
+    left: 50%;
+    transform: translatex(-50%);
+    width: 220px;
+    height: auto;
+    z-index: -1;
+  }
+  h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    margin-bottom: 1em;
+  }
+  .text-gradient {
+    background-image: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 400%;
+    background-position: 0%;
+  }
+  .instructions {
+    margin-bottom: 2rem;
+    border: 1px solid rgba(var(--accent-light), 25%);
+    background: linear-gradient(
+      rgba(var(--accent-dark), 66%),
+      rgba(var(--accent-dark), 33%)
+    );
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+  .instructions code {
+    font-size: 0.8em;
+    font-weight: bold;
+    background: rgba(var(--accent-light), 12%);
+    color: rgb(var(--accent-light));
+    border-radius: 4px;
+    padding: 0.3em 0.4em;
+  }
+  .instructions strong {
+    color: rgb(var(--accent-light));
+  }
+  .link-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(24ch, 1fr));
+    gap: 2rem;
+    padding: 0;
+  }
 </style>
