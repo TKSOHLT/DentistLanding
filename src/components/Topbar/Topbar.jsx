@@ -18,7 +18,6 @@ export default function Topbar() {
   //==============================
   //Controladlor de eventos scroll
   const handleScroll = () => {
-    console.log(scrollY)
     if (window.scrollY > 12) {
       setIsToggled(true);
     } else {
@@ -49,7 +48,7 @@ export default function Topbar() {
         {/* Logo */}
         <img
           className="mt-2"
-          src="../../images/imss.png"
+          src='../../../../images/tooth3d.png'
           alt="Ouroboros"
           width="20px"
         />
@@ -90,17 +89,17 @@ export default function Topbar() {
     {/* Mobile */}
       <div className="transition-all">
         <div className="fixed inset-x-0 top-0 z-40 flex h-[60px] items-center justify-center md:hidden">
-          <button className="bg-indigo-500 opacity-100 rounded-full w-20 h-7" onClick={toggleMobileMenu}>
+          <button className="bg-indigo-500 opacity-100 rounded-full w-20 h-7 text-white" onClick={toggleMobileMenu}>
             { menuOpen ? "Cerrar" : "Menú" }
           </button>
         </div>
 
-        <div className={`fixed inset-0 z-30 block h-full w-full overflow-y-auto bg-rich-blue pt-20 md:hidden ${menuOpen ? 'opacity-100' : 'opacity-0 invisible'}  duration-500`}>
-          <a href="#" className="mt-6 block border-b pb-6 font-display text-xl uppercase">Inicio</a>
-          <a href="#" className="mt-6 block border-b pb-6 font-display text-xl uppercase">Nosotros</a>
-          <a href="#" className="mt-6 block border-b pb-6 font-display text-xl uppercase">Servicios</a>
-          <a href="#" className="mt-6 block border-b pb-6 font-display text-xl uppercase">Promociones</a>
-          <a href="#" className="mt-6 block border-b pb-6 font-display text-xl uppercase">Contacto</a>
+        <div className={`fixed bg-white px-4 inset-0 z-30 block h-full w-full overflow-y-auto bg-rich-blue pt-20 md:hidden ${menuOpen ? 'opacity-100' : 'opacity-0 invisible'}  duration-500`}>
+          <a href="#" className="mt-6 block pb-6 font-display text-xl text-center uppercase">Inicio</a>
+          <a href="#" className="mt-6 block pb-6 font-display text-xl text-center uppercase">Nosotros</a>
+          <a href="#" className="mt-6 block pb-6 font-display text-xl text-center uppercase">Servicios</a>
+          <a href="#" className="mt-6 block pb-6 font-display text-xl text-center uppercase">Promociones</a>
+          <a href="#" className="mt-6 block pb-6 font-display text-xl text-center uppercase">Contacto</a>
         </div>
       </div>
     </>
