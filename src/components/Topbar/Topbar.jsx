@@ -54,13 +54,13 @@ export default function Topbar() {
         />
 
         {/* nav menú */}
-        <div className="flex justify-center items-center w-full h-full space-x-4">
+        <div className={`flex justify-center items-center w-full h-full space-x-4 ${isToggled ? "text-black" : "text-white"}`}>
         {/* <div class="flex w-full space-x-4 inset-x-0 inset-y-0"> */}
-          <a href="#" className="rounded-md px-3 py-2 text-sm font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Inicio</a>
-          <a href="#" className="rounded-md px-3 py-2 text-sm font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Nosotros</a>
-          <a href="#" className="rounded-md px-3 py-2 text-sm font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Servicios</a>
-          <a href="#" className="rounded-md px-3 py-2 text-sm font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Promociones</a>
-          <a href="#" className="rounded-md px-3 py-2 text-sm font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Contacto</a>
+          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Inicio</a>
+          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Nosotros</a>
+          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Servicios</a>
+          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Promociones</a>
+          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Contacto</a>
         </div>
 
         {/* Logo */}

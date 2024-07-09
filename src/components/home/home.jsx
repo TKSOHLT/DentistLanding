@@ -14,6 +14,7 @@ const handleScroll = () => {
     const scroll = window.scrollY/5;
 
     if(scroll <= 148){
+
         //images
         const toothTopLeft = document.getElementById("toothTopLeft"); // -50px, -200px initial
         toothTopLeft.style.transform = `translate(-50px, calc(-200px - ${scroll}px))`;
@@ -41,10 +42,49 @@ const handleScroll = () => {
     }
 }
 
+const initPositionImages = () => {
+
+  const width = window.innerWidth;
+  console.log(width)
+  //images
+  const toothTopLeft = document.getElementById("toothTopLeft"); // -50px, -200px initial
+  const toothTopBottom = document.getElementById("toothTopBottom"); // 100px, -50px initial
+  const toothTopRight = document.getElementById("toothTopRight"); // 250px, -150px initial
+  const toothBottomRight = document.getElementById("toothBottomRight"); // 100px, 150px initial
+  const toothBottomLeft = document.getElementById("toothBottomLeft"); // -120px, 150px initial
+  const toothBrush = document.getElementById("toothBrush"); // -340px, -100px initial
+  const toothBrushes = document.getElementById("toothBrushes"); // -200px, -270px initial
+  const toothPaste = document.getElementById("toothPaste"); // 350px, 120px initial
+
+  const scroll = 148;
+
+  if(width === 768){
+    toothTopLeft.style.transform = `translate(-50px, calc(-200px - ${scroll}px))`;
+    toothTopBottom.style.transform = `translate(calc(100px + ${scroll/2}px), calc(-50px - ${scroll * 2}px))`;
+    toothTopRight.style.transform = `translate(calc(250px + ${scroll}px), calc(-150px - ${scroll/10}px))`;
+    toothBottomRight.style.transform = `translate(calc(100px + ${scroll}px), calc(150px + ${scroll}px))`;
+    toothBottomLeft.style.transform = `translate(calc(-120px - ${scroll}px), calc(150px + ${scroll}px))`;
+    toothBrush.style.transform = `translate(calc(-340px - ${scroll}px), calc(-100px - ${scroll / 10}px))`;
+    toothBrushes.style.transform = `translate(calc(-200px - ${scroll}px), calc(-270px - ${scroll}px))`;
+    toothPaste.style.transform = `translate(calc(350px + ${scroll}px), calc(120px + ${scroll / 10}px))`;
+
+  }
+  // toothTopLeft.style.transform = `translate(-50px, calc(-200px - ${scroll}px))`;
+  // toothTopBottom.style.transform = `translate(calc(100px + ${scroll/2}px), calc(-50px - ${scroll * 2}px))`;
+  // toothTopRight.style.transform = `translate(calc(250px + ${scroll}px), calc(-150px - ${scroll/10}px))`;
+  // toothBottomRight.style.transform = `translate(calc(100px + ${scroll}px), calc(150px + ${scroll}px))`;
+  // toothBottomLeft.style.transform = `translate(calc(-120px - ${scroll}px), calc(150px + ${scroll}px))`;
+  // toothBrush.style.transform = `translate(calc(-340px - ${scroll}px), calc(-100px - ${scroll / 10}px))`;
+  // toothBrushes.style.transform = `translate(calc(-200px - ${scroll}px), calc(-270px - ${scroll}px))`;
+  // toothPaste.style.transform = `translate(calc(350px + ${scroll}px), calc(120px + ${scroll / 10}px))`;
+
+}
+
 useEffect(() => {
     //Listener de scroll
     window.addEventListener("scroll", handleScroll);
 
+    initPositionImages();
     // Se remueve el listener cuando se desmonta el componente
     return () => {
         window.removeEventListener("scroll", handleScroll);
@@ -57,7 +97,12 @@ useEffect(() => {
         <div className="sticky top-0">
           <div
             className="relative h-screen overflow-hidden"
-            style={{ background: "#3d5bc7" }}
+            style={{
+              background: "radial-gradient(circle at 30% center, #627ad0, #3d5bc7)",
+              backgroundImage: 'url("../../../public/images/blob-scene-haikei.svg")',
+              backgroundSize: "cover",
+              backgroundRepeat: "no-repeat",
+            }}
           >
             {/* Dentist text */}
             <div className="absolute inset-0 z-10 flex overflow-hidden">
@@ -67,7 +112,7 @@ useEffect(() => {
                     <h1 className="relative text-center">
                         <span>
                         {Array.from(lblHome).map((letter, index) => (
-                            <span key={index} className="relative inline-flex transition delay-[var(--delay)] duration-300 font-semibold text-9xl" style={{ fontFamily: 'Inter, sans-serif', zIndex: letter === "E" ? 50 : 0  }}>
+                            <span key={index} className="relative inline-flex transition delay-[var(--delay)] duration-300 font-semibold text-white text-6xl xl:text-9xl lg:text-8xl md:text-6xl" style={{ fontFamily: 'Inter, sans-serif', zIndex: letter === "E" ? 50 : 0  }}>
                                 {letter}
                             </span>
                             ))}
@@ -127,7 +172,7 @@ useEffect(() => {
                   {/* Pasta dental */}
                   <div className="absolute flex w-full justify-center transition-all z-10">
                     <div id="toothPaste" className="image duration-500" style={{translate: "none", rotate: "none", scale: "none", transform: "translate(350px, 120px)"}}>
-                        <img src={srcToothpaste} alt="tooth" className="rotate-[10deg]"/>
+                        <img src={srcToothpaste} alt="tooth" className="rotate-[10deg]" style={{width: "414px", height: "359px"}}/>
                     </div>
                   </div>
 
