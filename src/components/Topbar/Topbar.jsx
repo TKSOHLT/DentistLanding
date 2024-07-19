@@ -48,7 +48,7 @@ export default function Topbar() {
         {/* Logo */}
         <img
           className="mt-2"
-          src='../../../../images/tooth3d.png'
+          src='../../../../images/home/tooth3d.png'
           alt="Ouroboros"
           width="20px"
         />

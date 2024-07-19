@@ -3,10 +3,10 @@ import React, { useState, useEffect } from "react";
 export default function Home() {
 const lblHome = "MEGADENT";
 //Src images
-const srcTooth3d = '../../../../images/tooth3d.png';
-const srcToothBrush = '../../../../images/toothbrush.png';
-const srcToothBrushes = '../../../../images/toothbrushes.png';
-const srcToothpaste = '../../../../images/toothpaste.png';
+const srcTooth3d = '../../../../images/home/tooth3d.png';
+const srcToothBrush = '../../../../images/home/toothbrush.png';
+const srcToothBrushes = '../../../../images/home/toothbrushes.png';
+const srcToothpaste = '../../../../images/home/toothpaste.png';
 
 //Animaciones segùn el scroll en las imagenes del home
 const handleScroll = () => {
@@ -56,9 +56,9 @@ const initPositionImages = () => {
   const toothBrushes = document.getElementById("toothBrushes"); // -200px, -270px initial
   const toothPaste = document.getElementById("toothPaste"); // 350px, 120px initial
 
-  const scroll = 148;
+  const scroll = 50;
 
-  if(width === 768){
+  if(width <= 768){
     toothTopLeft.style.transform = `translate(-50px, calc(-200px - ${scroll}px))`;
     toothTopBottom.style.transform = `translate(calc(100px + ${scroll/2}px), calc(-50px - ${scroll * 2}px))`;
     toothTopRight.style.transform = `translate(calc(250px + ${scroll}px), calc(-150px - ${scroll/10}px))`;
@@ -99,7 +99,7 @@ useEffect(() => {
             className="relative h-screen overflow-hidden"
             style={{
               background: "radial-gradient(circle at 30% center, #627ad0, #3d5bc7)",
-              backgroundImage: 'url("../../../public/images/blob-scene-haikei.svg")',
+              backgroundImage: 'url("../../../public/images/home/blob-scene-haikei.svg")',
               backgroundSize: "cover",
               backgroundRepeat: "no-repeat",
             }}
