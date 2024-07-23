@@ -3,11 +3,14 @@ import Layout from "../layouts/Layout.astro";
 import Topbar from "../components/Topbar/Topbar.jsx"
 import Home from "../components/home/home.jsx"
 import PromotionsView from "../components/promotions/PromotionsView.jsx"
+import Services from "../components/services/Services.jsx"
+import Team from "../components/team/Team.jsx";
+import Contact from "../components/contact/Contact.jsx";
 
 import Card from "../components/Card.astro";
 ---
 
-<Layout title="Welcome to Astro.">
+<Layout title="Landing page">
   <main>
     <Topbar client:load/>
 
@@ -15,12 +18,12 @@ import Card from "../components/Card.astro";
 
     <PromotionsView client:load></PromotionsView>
 
-    <!-- <section className="relative">
-      <div style="height: 500px; background: linear-gradient(to bottom, #3d5bc7, white)">
+    <Services client:load></Services>
 
-    </section> -->
+    <Team client:load></Team>
 
-    </div>
+    <Contact client:only="react"></Contact>
+
   </main>
 </Layout>
 
