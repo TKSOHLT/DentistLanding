@@ -66,7 +66,7 @@ export default function Topbar() {
         {/* Logo */}
         <img
           className="transition-all duration-500"
-          src="../../images/Ouroboros.svg"
+          src='../../../../images/home/tooth3d.png'
           alt="Ouroboros"
           width="40px"
           style={{ opacity: isToggled ? 100 : 0 }}
@@ -78,7 +78,7 @@ export default function Topbar() {
         className={`fixed top-3 right-3 z-10 hidden transition duration-500 xl:block`}
       >
         <img
-          src="../../images/Ouroboros.svg"
+          src='../../../../images/home/tooth3d.png'
           alt="Ouroboros"
           width="100px"
           style={{ opacity: isToggled ? 0 : 100 }}

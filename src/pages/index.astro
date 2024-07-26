@@ -6,8 +6,8 @@ import PromotionsView from "../components/promotions/PromotionsView.jsx"
 import Services from "../components/services/Services.jsx"
 import Team from "../components/team/Team.jsx";
 import Contact from "../components/contact/Contact.jsx";
+import Foot from "../components/foot/Foot.jsx";
 
-import Card from "../components/Card.astro";
 ---
 
 <Layout title="Landing page">
@@ -23,6 +23,8 @@ import Card from "../components/Card.astro";
     <Team client:load></Team>
 
     <Contact client:only="react"></Contact>
+
+    <Foot client:only="react"></Foot>
 
   </main>
 </Layout>

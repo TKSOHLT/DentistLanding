@@ -48,7 +48,7 @@ export default function Contact() {
                             </div>
                             {/* Enviar */}
                             <div className="col-span-1">
-                                <button className="flex items-center justify-center w-full h-[50px] rounded-full text-white font-light text-xl bg-green-500 py-2 px-4 border border-[#2C2C2C] bg-[#2C2C2C] hover:bg-white hover:text-black focus:outline-none focus:shadow-outline">
+                                <button className="flex items-center justify-center w-full h-[50px] rounded-full text-white font-light text-xl py-2 px-4 border border-[#2C2C2C] bg-[#2C2C2C] hover:bg-white hover:text-black focus:outline-none focus:shadow-outline">
                                     <span className="mr-2">Enviar</span>
                                     <FaRegPaperPlane className="text-2xl" />
                                 </button>
