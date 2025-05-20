@@ -3,13 +3,12 @@ import Card from './components/Card.jsx'
 
 export default function Services() {
     // Src images
-    const whiteHeartSrc = "../../../public/images/services/white-heart.png";
-    const crown3dSrc = "../../../public/images/services/crown3d.png";
-    const diamond3dSrc = "../../../public/images/services/diamond3d.png";
-    const syringe3dSrc = "../../../public/images/services/syringe3d.png";
+    const whiteHeartSrc = "/images/services/white-heart.png";
+    const crown3dSrc = "/images/services/crown3d.png";
+    const diamond3dSrc = "/images/services/diamond3d.png";
+    const syringe3dSrc = "/images/services/syringe3d.png";
     // SRC video
-    const dentalVideoSrc =
-        "../../../public/images/services/depositphotos_187817590-stock-video-dentist-at-work-in-the.mp4";
+    const dentalVideoSrc = "/images/services/dentist_video.mp4";
     return (
         <>
             <div className="mt-[100px] mb-[100px] pt-[100px] pb-[100px] bg-[#EFF0F1] rounded-3xl">

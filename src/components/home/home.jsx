@@ -131,7 +131,7 @@ export default function Home() {
               background:
                 "radial-gradient(circle at 30% center, #627ad0, #3d5bc7)",
               backgroundImage:
-                'url("../../../public/images/home/blob-scene-haikei.svg")',
+                'url("/images/home/blob-scene-haikei.svg")',
               backgroundSize: "cover",
               backgroundRepeat: "no-repeat",
             }}

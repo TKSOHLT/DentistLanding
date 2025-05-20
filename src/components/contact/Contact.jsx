@@ -5,9 +5,9 @@ import DateTimePicker from './components/DateTimePicker.jsx';
 
 export default function Contact() {
     // src images
-    const doctorOneSrc = "../../../public/images/team/doctor1.png";
-    const doctorTwoSrc = "../../../public/images/team/doctor2.png";
-    const doctorThreeSrc = "../../../public/images/team/doctor3.png";
+    const doctorOneSrc = "/images/team/doctor1.png";
+    const doctorTwoSrc = "/images/team/doctor2.png";
+    const doctorThreeSrc = "/images/team/doctor3.png";
 
     const [value, setValue] = useState('10:00');
 

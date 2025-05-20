@@ -3,9 +3,9 @@ import Card from "./components/Card.jsx"
 
 export default function Team() {
     // src images
-    const doctorOneSrc = "../../../public/images/team/doctor1.png";
-    const doctorTwoSrc = "../../../public/images/team/doctor2.png";
-    const doctorThreeSrc = "../../../public/images/team/doctor3.png";
+    const doctorOneSrc = "/images/team/doctor1.png";
+    const doctorTwoSrc = "/images/team/doctor2.png";
+    const doctorThreeSrc = "/images/team/doctor3.png";
 
     return (
     <>

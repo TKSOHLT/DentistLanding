@@ -2,8 +2,8 @@ import React, { useState, useEffect } from "react";
 import anime from "animejs";
 
 export default function BannerText() {
-  const toothBrackets = "../../../public/images/promotions/toothbrackets.png";
-  const toothsBrackets = "../../../public/images/promotions/toothsbrackets.png";
+  const toothBrackets = "/images/promotions/toothbrackets.png";
+  const toothsBrackets = "/images/promotions/toothsbrackets.png";
 
   useEffect(() => {
     console.log(window.innerWidth);
