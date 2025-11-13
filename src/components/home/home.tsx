@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useEffect } from "react";
 import anime from "animejs";
 
 export default function Home() {
@@ -123,7 +123,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="motion-reduce:min-h-0 sm:min-h-[calc(100vh+1000px)]">
+      <section id="inicio" className="motion-reduce:min-h-0 sm:min-h-[calc(100vh+1000px)]">
         <div className="sticky top-0">
           <div
             className="relative h-screen overflow-hidden"
@@ -163,7 +163,7 @@ export default function Home() {
                   <div className="absolute flex w-full justify-center transition-all">
                     <div
                       id="toothTopLeft"
-                      className="image duration-500"
+                      className="image duration-500 hover:scale-110 active:scale-95 transition-transform"
                       style={{
                         translate: "none",
                         rotate: "none",
@@ -174,7 +174,7 @@ export default function Home() {
                       <img
                         src={srcTooth3d}
                         alt="tooth"
-                        className="rotate-180"
+                        className="rotate-180 "
                         style={{ width: "102px", height: "122px" }}
                       />
                     </div>
@@ -195,7 +195,7 @@ export default function Home() {
                       <img
                         src={srcTooth3d}
                         alt="tooth"
-                        className="rotate-[220deg]"
+                        className="rotate-[220deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "102px", height: "122px" }}
                       />
                     </div>
@@ -216,7 +216,7 @@ export default function Home() {
                       <img
                         src={srcTooth3d}
                         alt="tooth"
-                        className="rotate-[320deg]"
+                        className="rotate-[320deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "102px", height: "122px" }}
                       />
                     </div>
@@ -237,7 +237,7 @@ export default function Home() {
                       <img
                         src={srcTooth3d}
                         alt="tooth"
-                        className="rotate-[340deg] "
+                        className="rotate-[340deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "102px", height: "122px" }}
                       />
                     </div>
@@ -258,7 +258,7 @@ export default function Home() {
                       <img
                         src={srcTooth3d}
                         alt="tooth"
-                        className="rotate-[35deg]"
+                        className="rotate-[35deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "102px", height: "122px" }}
                       />
                     </div>
@@ -279,7 +279,7 @@ export default function Home() {
                       <img
                         src={srcToothBrush}
                         alt="tooth"
-                        className="rotate-[360deg]"
+                        className="rotate-[360deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "207px", height: "350px" }}
                       />
                     </div>
@@ -300,7 +300,7 @@ export default function Home() {
                       <img
                         src={srcToothBrushes}
                         alt="tooth"
-                        className="rotate-[10deg]"
+                        className="rotate-[10deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "268px", height: "400px" }}
                       />
                     </div>
@@ -321,7 +321,7 @@ export default function Home() {
                       <img
                         src={srcToothpaste}
                         alt="tooth"
-                        className="rotate-[10deg]"
+                        className="rotate-[10deg] hover:scale-110 active:scale-95 transition-transform"
                         style={{ width: "414px", height: "359px" }}
                       />
                     </div>

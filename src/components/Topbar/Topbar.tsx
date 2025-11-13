@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 export default function Topbar() {
   //Desktop
@@ -56,11 +56,11 @@ export default function Topbar() {
         {/* nav menú */}
         <div className={`flex justify-center items-center w-full h-full space-x-4 ${isToggled ? "text-black" : "text-white"}`}>
         {/* <div className="flex w-full space-x-4 inset-x-0 inset-y-0"> */}
-          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Inicio</a>
-          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Nosotros</a>
-          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Servicios</a>
-          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Promociones</a>
-          <a href="#" className="rounded-md px-3 py-2 text-md font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Contacto</a>
+          <a href="#inicio" className="rounded-md px-3 py-2 text-base font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Inicio</a>
+          <a href="#promociones" className="rounded-md px-3 py-2 text-base font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Promociones</a>
+          <a href="#servicios" className="rounded-md px-3 py-2 text-base font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Servicios</a>
+          <a href="#nosotros" className="rounded-md px-3 py-2 text-base font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Nosotros</a>
+          <a href="#contacto" className="rounded-md px-3 py-2 text-base font-medium hover:bg-stone-950 hover:text-white transition-all duration-350">Contacto</a>
         </div>
 
         {/* Logo */}
